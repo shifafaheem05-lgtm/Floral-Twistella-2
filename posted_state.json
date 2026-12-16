@@ -1,6 +1,6 @@
 {
-  "last_day": 41,
-  "last_posted_date": "2026-12-15",
+  "last_day": 42,
+  "last_posted_date": "2026-12-16",
   "history": [
     {
       "date": "2026-09-20",
@@ -515,6 +515,12 @@
     {
       "date": "2026-12-15",
       "day": 41,
+      "facebook": "ok",
+      "instagram": "ok"
+    },
+    {
+      "date": "2026-12-16",
+      "day": 42,
       "facebook": "ok",
       "instagram": "ok"
     }
