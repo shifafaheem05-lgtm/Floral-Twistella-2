@@ -1,13 +1,7 @@
 {
-  "last_day": 13,
-  "last_posted_date": "2027-01-01",
+  "last_day": 14,
+  "last_posted_date": "2027-01-02",
   "history": [
-    {
-      "date": "2026-10-04",
-      "day": 14,
-      "facebook": "ok",
-      "instagram": "ok"
-    },
     {
       "date": "2026-10-05",
       "day": 15,
@@ -539,6 +533,12 @@
     {
       "date": "2027-01-01",
       "day": 13,
+      "facebook": "ok",
+      "instagram": "ok"
+    },
+    {
+      "date": "2027-01-02",
+      "day": 14,
       "facebook": "ok",
       "instagram": "ok"
     }
